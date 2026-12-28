@@ -79,10 +79,10 @@ export const useDataStore = defineStore('data', {
         // # =============================================
         // # ----- ICONS ---->
         // # =============================================
-        facebookIconUrl: 'svg/facebook-square-brands.svg',
-        instagramIconUrl: 'svg/instagram-brands.svg',
-        tripadvisorIconUrl: 'svg/tripadvisor-brands.svg',
-        emailIconUrl: 'svg/envelope-regular.svg',
+        facebookIconUrl: '/svg/facebook-square-brands.svg',
+        instagramIconUrl: '/svg/instagram-brands.svg',
+        tripadvisorIconUrl: '/svg/tripadvisor-brands.svg',
+        emailIconUrl: '/svg/envelope-regular.svg',
 
         // # =============================================
         // # ----- ESTABLISHMENT DATA ---->

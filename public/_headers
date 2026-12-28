@@ -1,0 +1,15 @@
+# Cloudflare Pages response headers (https://developers.cloudflare.com/pages/configuration/headers/)
+
+# Nitro's cloudflare-pages preset appends the long-lived cache rules for /_nuxt/* at build time.
+
+# Images keep their file name between deploys: cache for a day, refresh in the background.
+/img/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/svg/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

@@ -47,8 +47,17 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2025-10-01',
 
+  // The site is fully static: `nuxt generate` prerenders every page to HTML
+  // and Cloudflare Pages serves the result from its CDN (no Functions needed).
+  ssr: true,
+
   nitro: {
-    compatibilityDate: '2025-10-01'
+    compatibilityDate: '2025-10-01',
+    prerender: {
+      crawlLinks: true,
+      // Listed explicitly because /about and /delivery are not linked from any page.
+      routes: ['/', '/about', '/book', '/contact', '/delivery', '/menu']
+    }
   },
 
   runtimeConfig: {

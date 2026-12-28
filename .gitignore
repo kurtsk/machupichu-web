@@ -7,3 +7,9 @@ node_modules
 .env
 dist
 .idea
+.data
+.wrangler
+.DS_Store
+
+# Design source files, never published
+public/img/NMSDC-Logo-MBE.af
