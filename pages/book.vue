@@ -3,6 +3,8 @@ import {useDataStore} from '~/stores/data-store.js'
 import Logo from "~/components/Lgo.vue";
 
 const dataStore = useDataStore()
+
+useHead({ title: 'Reservas' })
 </script>
 
 <template>

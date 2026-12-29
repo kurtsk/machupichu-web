@@ -43,6 +43,8 @@ import Lgo from "~/components/Lgo.vue";
 
 
 const dataStore = useDataStore()
+
+useHead({ title: 'Carta' })
 </script>
 
 <style lang="scss">

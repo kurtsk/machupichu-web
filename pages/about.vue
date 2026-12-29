@@ -53,6 +53,8 @@ definePageMeta({
   //   mode: 'out-in',
   // },
 })
+
+useHead({ title: 'Nosotros' })
 </script>
 
 <style lang="scss">

@@ -116,6 +116,8 @@ onMounted( () => {
   // console.log(dataStore.appEmail)
   // console.log(dataStore.emailIconUrl)
 })
+
+useHead({ title: 'Contacto' })
 </script>
 
 <style lang="scss">

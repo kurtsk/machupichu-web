@@ -6,6 +6,14 @@
   </v-app>
 </template>
 <script setup>
+import { useDataStore } from '~/stores/data-store'
+
+const siteName = useDataStore().appName
+
+// Pages set only their own name with useHead({ title }); the home page sets none.
+useHead({
+  titleTemplate: (title) => (title ? `${title} · ${siteName}` : siteName),
+})
 const layout = "default";
 </script>
 <style lang="scss">

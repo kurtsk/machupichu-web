@@ -41,6 +41,8 @@ import Lgo from "~/components/Lgo.vue";
 
 
 const dataStore = useDataStore()
+
+useHead({ title: 'Delivery' })
 </script>
 
 <style lang="scss">
