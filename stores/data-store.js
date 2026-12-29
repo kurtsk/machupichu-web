@@ -7,7 +7,7 @@ export const useDataStore = defineStore('data', {
     state: () => {
 
       return {
-        appName: 'Machupichu',
+        appName: 'Machu Picchu',
         apiUrlBase: 'https://machupicchu.cl',
         apiUrlGallery: 'galleryurl',
         spaceUrlBase: 'spaceurl',

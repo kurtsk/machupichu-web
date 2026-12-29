@@ -1,8 +1,8 @@
 {
   "name": "machupicchu",
   "version": "1.0.1",
-  "description": "Machupichu",
-  "productName": "Machupichu",
+  "description": "Machu Picchu",
+  "productName": "Machu Picchu",
   "author": "kurts kisis <kurtsk@kisis.net>",
   "private": true,
   "scripts": {
